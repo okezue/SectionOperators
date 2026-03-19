@@ -1,0 +1,9 @@
+/.lake
+*.pdf
+*.aux
+*.log
+*.synctex.gz
+*.bbl
+*.blg
+paper.tex
+refs.bib
